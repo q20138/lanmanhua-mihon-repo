@@ -1,0 +1,36 @@
+{
+  "name": "Lanmanhua",
+  "badgeLabel": "LMH",
+  "signingKey": "3ce98195232dda88c25ba249bfc372190cd3faa7ab33b8e97b409209dada7851",
+  "contact": {
+    "website": "https://github.com/q20138/lanmanhua-mihon-repo",
+    "discord": null
+  },
+  "extensionList": {
+    "extensions": [
+      {
+        "name": "Lanmanhua",
+        "packageName": "eu.kanade.tachiyomi.extension.zh.lanmanhua",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/q20138/lanmanhua-mihon-repo/main/apk/tachiyomi-zh.lanmanhua-v1.6.1.apk",
+          "iconUrl": "https://raw.githubusercontent.com/q20138/lanmanhua-mihon-repo/main/icon/eu.kanade.tachiyomi.extension.zh.lanmanhua.png"
+        },
+        "extensionLib": "1.6",
+        "versionCode": 1,
+        "versionName": "1.6.1",
+        "contentWarning": "MIXED",
+        "sources": [
+          {
+            "id": 8919403694490619322,
+            "name": "懒漫画",
+            "language": "zh",
+            "homeUrl": "https://kz.lanmanhua.com",
+            "mirrorUrls": [],
+            "message": "原应用上游域名当前没有有效 DNS 记录；请在扩展设置中填写恢复后的 API 地址。"
+          }
+        ]
+      }
+    ]
+  },
+  "extensionListUrl": null
+}
